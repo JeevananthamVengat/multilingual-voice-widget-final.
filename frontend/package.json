@@ -1,0 +1,27 @@
+{
+  "name": "multilingual-voice-widget",
+  "version": "1.0.0",
+  "description": "Multilingual STT/TTS Voice Widget with Groq + Agent Tools",
+  "private": true,
+  "scripts": {
+    "dev":     "vite",
+    "build":   "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios":        "^1.6.7",
+    "react":        "^18.3.1",
+    "react-dom":    "^18.3.1",
+    "react-icons":  "^5.1.0",
+    "zustand":      "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/react":            "^18.3.1",
+    "@types/react-dom":        "^18.3.1",
+    "@vitejs/plugin-react":    "^4.3.1",
+    "autoprefixer":            "^10.4.19",
+    "postcss":                 "^8.4.38",
+    "tailwindcss":             "^3.4.3",
+    "vite":                    "^5.2.11"
+  }
+}
